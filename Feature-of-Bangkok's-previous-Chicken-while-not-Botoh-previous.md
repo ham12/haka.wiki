@@ -10,7 +10,7 @@ It will not be simple for US to seek out Krung Thep chicken with all the options
 
 Finding a special Krung Thep chicken also can be done by selecting chicken Krung Thep still descendants of F1 from the first Krung Thep chicken. Chickens of this sort will be known from physical characteristics, among others, long body with rigid and rough reinforcement, onerous however short voice, and within the back of the groin, found a feather with constant color with the shoulders, neck, and back.
 
-Special Krung Thep chicken descendants of F1 usually conjointly contains a yellow glow within the pupils of his eyes. however the foremost necessary feature is that the bone density. Bone density is extremely potent on the strength and nimbleness of Krung Thep chickens within the field of battle. In determinative the kind of Krung Thep chicken Krung Thep is nice, you'll follow the subsequent indicators: [Ayam bangkok](http://alihamdan.id/cara-merawat-ayam-jago/)
+Special Krung Thep chicken descendants of F1 usually conjointly contains a yellow glow within the pupils of his eyes. however the foremost necessary feature is that the bone density. Bone density is extremely potent on the strength and nimbleness of Krung Thep chickens within the field of battle. In determinative the kind of Krung Thep chicken Krung Thep is nice, you'll follow the subsequent indicators: 
 
 Bone association between head and neck higher not stand out.
 The nearer the neck vertebrae the higher the standard of the chicken.
